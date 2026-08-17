@@ -1,0 +1,128 @@
+/* Variables de couleurs principales */
+:root {
+  --dom-blue: #0047BA;
+  --dom-blue-dark: #002366;
+  --dom-blue-hover: #003399;
+  --dom-blue-light: #EBF3FF;
+  --dom-yellow: #FFCC00;
+}
+
+/* Styles généraux */
+body {
+  background-color: #f8f9fa;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Classes utilitaires de couleurs */
+.text-dom-blue {
+  color: var(--dom-blue) !important;
+}
+
+.bg-dom-blue {
+  background-color: var(--dom-blue) !important;
+}
+
+.bg-dom-blue-dark {
+  background-color: var(--dom-blue-dark) !important;
+}
+
+.bg-dom-blue-light {
+  background-color: var(--dom-blue-light) !important;
+}
+
+/* Boutons personnalisés */
+.btn-dom-blue {
+  background-color: var(--dom-blue);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-dom-blue:hover {
+  background-color: var(--dom-blue-dark);
+  color: #ffffff;
+}
+
+.btn-dom-yellow {
+  background-color: var(--dom-yellow);
+  color: var(--dom-blue-dark);
+  font-weight: bold;
+  border: none;
+}
+
+.btn-dom-yellow:hover {
+  background-color: #e6b800;
+  color: var(--dom-blue-dark);
+}
+
+/* Hero Banner */
+.hero-banner {
+  background: linear-gradient(135deg, var(--dom-blue) 0%, #0066ff 100%);
+  border-radius: 1.5rem;
+}
+
+.hero-text-container {
+  max-width: 500px;
+}
+
+/* Cartes */
+.card-custom {
+  border: 1px solid #e9ecef;
+  border-radius: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-custom:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+/* Style de la Sidebar */
+
+.sidebar-card {
+  background-color: var(--dom-blue);
+  border-radius: 1.25rem;
+  padding: 1.25rem 1rem;
+}
+
+.sidebar-item-active {
+  background-color: #0033aa;
+  color: #ffffff !important;
+  font-weight: 600;
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.sidebar-menu a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.sidebar-heading {
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Subtextes et petits badges */
+.badge-subtext {
+  font-size: 0.75rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
