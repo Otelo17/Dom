@@ -1,126 +1,83 @@
-/* Variables de couleurs principales */
+/* Variables de couleurs de la marque DOM */
 :root {
   --dom-blue: #0047BA;
   --dom-blue-dark: #002366;
-  --dom-blue-hover: #003399;
-  --dom-blue-light: #EBF3FF;
   --dom-yellow: #FFCC00;
 }
 
-/* Styles généraux */
 body {
-  background-color: #f8f9fa;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f4f6fb !important; /* Fond légèrement bleuté */
 }
 
-/* Classes utilitaires de couleurs */
-.text-dom-blue {
-  color: var(--dom-blue) !important;
+/* Structure de la carte principale */
+.login-card {
+  width: 900px;
+  border-radius: 1.5rem;
+  border: none;
+  min-height: 600px;
 }
 
-.bg-dom-blue {
-  background-color: var(--dom-blue) !important;
+/* Panneau de gauche avec le dégradé et l'image d'épicerie en arrière-plan */
+.login-left-panel {
+  border-radius: 1.25rem;
+  /* Superposition d'un dégradé bleu DOM et de l'image de l'épicerie */
+  background: linear-gradient(135deg, rgba(0, 71, 186, 0.85) 0%, rgba(0, 35, 102, 0.95) 100%), 
+              url('9 Easy Ways to Save Money at the Grocery Store.jpg');
+  background-size: cover;
+  background-position: center;
 }
 
-.bg-dom-blue-dark {
-  background-color: var(--dom-blue-dark) !important;
+/* Logo de la marque dans le formulaire */
+.login-logo {
+  max-width: 80px;
+  height: auto;
+  object-fit: contain;
 }
 
-.bg-dom-blue-light {
-  background-color: var(--dom-blue-light) !important;
+/* Personnalisation des champs de saisie */
+.custom-input {
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #dee2e6;
+  font-size: 0.9rem;
+  box-shadow: none !important;
 }
 
-/* Boutons personnalisés */
+.custom-input:focus {
+  border-color: var(--dom-blue);
+}
+
+.input-group-text {
+  border-radius: 0 0.5rem 0.5rem 0;
+  border: 1px solid #dee2e6;
+}
+
+/* Bouton principal DOM */
 .btn-dom-blue {
   background-color: var(--dom-blue);
-  color: #ffffff;
+  color: white;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s;
   border: none;
 }
 
 .btn-dom-blue:hover {
   background-color: var(--dom-blue-dark);
-  color: #ffffff;
+  color: white;
 }
 
-.btn-dom-yellow {
-  background-color: var(--dom-yellow);
-  color: var(--dom-blue-dark);
-  font-weight: bold;
-  border: none;
+/* Boutons réseaux sociaux */
+.btn-social {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  transition: all 0.2s;
 }
 
-.btn-dom-yellow:hover {
-  background-color: #e6b800;
-  color: var(--dom-blue-dark);
-}
-
-/* Hero Banner */
-.hero-banner {
-  background: linear-gradient(135deg, var(--dom-blue) 0%, #0066ff 100%);
-  border-radius: 1.5rem;
-}
-
-.hero-text-container {
-  max-width: 500px;
-}
-
-/* Cartes */
-.card-custom {
-  border: 1px solid #e9ecef;
-  border-radius: 1rem;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.card-custom:hover {
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
-}
-
-/* Style de la Sidebar */
-
-.sidebar-card {
-  background-color: var(--dom-blue);
-  border-radius: 1.25rem;
-  padding: 1.25rem 1rem;
-}
-
-.sidebar-item-active {
-  background-color: #0033aa;
-  color: #ffffff !important;
-  font-weight: 600;
-  border-radius: 0.6rem;
-  padding: 0.6rem 0.85rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-}
-
-.sidebar-menu a {
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: none;
-  padding: 0.5rem 0.85rem;
-  border-radius: 0.6rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.875rem;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.sidebar-menu a:hover {
-  background-color: rgba(255, 255, 255, 0.15);
-  color: #ffffff;
-}
-
-.sidebar-heading {
-  font-size: 0.7rem;
-  letter-spacing: 0.05em;
-  color: rgba(255, 255, 255, 0.6);
-}
-
-/* Subtextes et petits badges */
-.badge-subtext {
-  font-size: 0.75rem;
+.btn-social:hover {
+  background-color: #e9ecef;
 }
 
 .cursor-pointer {
